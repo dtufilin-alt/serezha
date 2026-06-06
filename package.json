@@ -1,0 +1,9 @@
+{
+  "name": "serezha-client-card",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "python3 -m http.server 8080",
+    "check": "python3 - <<'PY'\nfrom pathlib import Path\nfor p in ['index.html','spec/client-card-tz.md']:\n    assert Path(p).exists(), f'{p} missing'\nprint('ok')\nPY"
+  }
+}
