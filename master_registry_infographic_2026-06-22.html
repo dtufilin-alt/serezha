@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Создан мастер-реестр данных ЦНИИОИЗ</title>
+  <style>
+    :root{
+      --bg:#f6f2ea; --ink:#17212b; --muted:#667085; --card:#fffdf8; --line:#e7dfd1;
+      --blue:#2563eb; --teal:#0f9f8f; --green:#2e7d32; --orange:#f59e0b; --red:#c2410c; --purple:#7c3aed;
+      --shadow:0 18px 45px rgba(31,41,55,.10); --radius:28px;
+    }
+    *{box-sizing:border-box} body{margin:0;background:radial-gradient(circle at 10% 0%,#fff8e8 0,#f6f2ea 35%,#eef5f7 100%);color:var(--ink);font-family:Inter,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;}
+    .page{max-width:1180px;margin:0 auto;padding:54px 34px 70px}.hero{display:flex;gap:26px;align-items:flex-start;margin-bottom:28px}.seal{width:82px;height:82px;border-radius:24px;background:linear-gradient(135deg,var(--blue),var(--teal));box-shadow:var(--shadow);display:grid;place-items:center;color:white;font-size:38px;font-weight:900;flex:0 0 auto}.title h1{font-size:58px;line-height:1.02;margin:0;letter-spacing:-.045em}.date{margin-top:16px;color:var(--muted);font-size:18px}.grid{display:grid;grid-template-columns:repeat(12,1fr);gap:22px}.card{background:rgba(255,253,248,.92);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:28px;position:relative;overflow:hidden}.card:before{content:"";position:absolute;inset:0;background:linear-gradient(120deg,rgba(255,255,255,.45),transparent 42%);pointer-events:none}.kpi{grid-column:span 3;min-height:150px}.kpi .num{font-size:54px;font-weight:900;letter-spacing:-.04em;color:var(--blue)}.kpi .label{font-size:19px;color:var(--muted);font-weight:700}.wide{grid-column:span 12}.half{grid-column:span 6}.section-title{font-size:31px;line-height:1.1;margin:0 0 22px;font-weight:900;letter-spacing:-.025em}.flow{display:grid;grid-template-columns:repeat(6,1fr);gap:14px}.step{background:#f8fafc;border:1px solid #e5e7eb;border-radius:20px;padding:18px 15px;min-height:170px}.step .n{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;background:var(--ink);color:white;font-weight:900;margin-bottom:12px}.step b{display:block;font-size:18px;margin-bottom:8px}.step p{margin:0;color:var(--muted);font-size:15.5px;line-height:1.35}.bars{display:flex;flex-direction:column;gap:22px}.bar-row{display:grid;grid-template-columns:270px 1fr 135px;gap:16px;align-items:center}.bar-name{font-size:19px;font-weight:850}.bar-track{height:38px;border-radius:999px;background:#eee7db;overflow:hidden;position:relative}.bar-fill{height:100%;width:0;border-radius:999px;background:var(--c);transition:width 1.25s cubic-bezier(.2,.8,.2,1)}.bar-value{font-size:22px;font-weight:900;text-align:right}.note{color:var(--muted);font-size:16px;line-height:1.45;margin-top:18px}.cols{display:flex;flex-wrap:wrap;gap:10px}.pill{padding:9px 12px;border-radius:999px;background:#f1f5f9;border:1px solid #e2e8f0;font-size:15px;font-weight:750}.op-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.op{padding:18px;border-radius:20px;background:#f8fafc;border:1px solid #e5e7eb}.op b{font-size:18px}.op p{font-size:15.5px;line-height:1.38;color:var(--muted);margin:8px 0 0}.example{background:linear-gradient(135deg,#fffdf8,#fff7df)}.formula-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:18px}.formula{background:white;border:1px solid var(--line);border-radius:22px;padding:20px}.formula b{color:var(--blue);font-size:19px}.formula p{margin:10px 0 0;line-height:1.4}.bullets{margin:20px 0 0;padding:0;list-style:none}.bullets li{position:relative;padding-left:26px;margin:10px 0;line-height:1.38}.bullets li:before{content:"";position:absolute;left:2px;top:.65em;width:10px;height:10px;border-radius:50%;background:var(--orange)}.warning{margin-top:18px;padding:16px 18px;border-radius:18px;background:#fff1f2;border:1px solid #fecdd3;color:#9f1239;font-weight:800;line-height:1.38}.footer{margin-top:22px;color:var(--muted);font-size:15px;text-align:center}@media(max-width:900px){.page{padding:28px 16px}.title h1{font-size:38px}.kpi,.half{grid-column:span 12}.flow,.op-grid,.formula-grid{grid-template-columns:1fr}.bar-row{grid-template-columns:1fr}.bar-value{text-align:left}.hero{align-items:center}.seal{width:64px;height:64px}}
+  </style>
+</head>
+<body>
+  <main class="page">
+    <section class="hero">
+      <div class="seal">Ц</div>
+      <div class="title">
+        <h1>Создан мастер-реестр данных ЦНИИОИЗ</h1>
+        <div class="date">Состояние на 22 июня 2026 года</div>
+      </div>
+    </section>
+
+    <section class="grid">
+      <div class="card kpi"><div class="num">21&nbsp;542</div><div class="label">показателя в мастер‑реестре</div></div>
+      <div class="card kpi"><div class="num">135</div><div class="label">уникальных источников / monitoring_id</div></div>
+      <div class="card kpi"><div class="num">121</div><div class="label">мониторинг АСММС</div></div>
+      <div class="card kpi"><div class="num">44</div><div class="label">формы ФСН в реестре</div></div>
+
+      <div class="card wide">
+        <h2 class="section-title">Порядок формирования реестра</h2>
+        <div class="flow">
+          <div class="step"><div class="n">1</div><b>Справочник мониторингов</b><p>Собрали 121 мониторинг: название, периодичность, основание, куратор.</p></div>
+          <div class="step"><div class="n">2</div><b>Разбор форм</b><p>Вытащили показатели, листы, строки, графы и исходные названия.</p></div>
+          <div class="step"><div class="n">3</div><b>ФСН и приказы</b><p>Добавили федеральные статформы с контекстом разделов и таблиц.</p></div>
+          <div class="step"><div class="n">4</div><b>Дедупликация</b><p>Ключ: monitoring_id + monitoring_name + indicator_name + subject_area.</p></div>
+          <div class="step"><div class="n">5</div><b>Таксономия</b><p>Разнесли показатели по предметным областям по типу данных.</p></div>
+          <div class="step"><div class="n">6</div><b>Следующий слой</b><p>Методики расчётов: формулы, proxy‑показатели, SQL‑подсказки.</p></div>
+        </div>
+      </div>
+
+      <div class="card half">
+        <h2 class="section-title">Распределение по предметным областям</h2>
+        <div class="bars" id="bars">
+          <div class="bar-row" style="--c:var(--green)" data-pct="54.68"><div class="bar-name">Ресурсы</div><div class="bar-track"><div class="bar-fill"></div></div><div class="bar-value">11&nbsp;779 показателей</div></div>
+          <div class="bar-row" style="--c:var(--blue)" data-pct="22.00"><div class="bar-name">Объемы помощи</div><div class="bar-track"><div class="bar-fill"></div></div><div class="bar-value">4&nbsp;739 показателей</div></div>
+          <div class="bar-row" style="--c:var(--red)" data-pct="14.58"><div class="bar-name">Результаты (здоровье населения и удовлетворенность)</div><div class="bar-track"><div class="bar-fill"></div></div><div class="bar-value">3&nbsp;141 показатель</div></div>
+          <div class="bar-row" style="--c:var(--orange)" data-pct="8.74"><div class="bar-name">Процессы</div><div class="bar-track"><div class="bar-fill"></div></div><div class="bar-value">1&nbsp;883 показателя</div></div>
+        </div>
+        <div class="note">Удовлетворенность объединена с блоком результатов: это не отдельный массив ресурсов или процессов, а результат взаимодействия населения с системой здравоохранения.</div>
+      </div>
+
+      <div class="card half">
+        <h2 class="section-title">Что хранится в каждой строке</h2>
+        <p class="note" style="margin-top:0">Реестр сохраняет не только название показателя, но и происхождение: форму, лист, строку, графу и методические атрибуты.</p>
+        <div class="cols">
+          <span class="pill">monitoring_id</span><span class="pill">monitoring_name</span><span class="pill">indicator_name</span><span class="pill">subject_area</span><span class="pill">periodicity</span><span class="pill">primary_data_source</span><span class="pill">granularity_level</span><span class="pill">original_sheet_name</span><span class="pill">original_row_name</span><span class="pill">original_column_name</span><span class="pill">aggregation_note</span>
+        </div>
+        <p class="note">Это позволяет искать показатель по смыслу и сразу видеть, откуда его брать в исходной отчётности.</p>
+      </div>
+
+      <div class="card wide">
+        <h2 class="section-title">Какие возможности это даёт</h2>
+        <div class="op-grid">
+          <div class="op"><b>Быстрый поиск источника</b><p>По пользовательскому запросу найти форму, строку, графу и периодичность.</p></div>
+          <div class="op"><b>Сбор методики расчёта</b><p>Подобрать числитель, знаменатель, фильтры и уровень агрегации.</p></div>
+          <div class="op"><b>Проверка полноты</b><p>Сразу сказать, чего нет в master и какой нужен внешний proxy‑показатель.</p></div>
+          <div class="op"><b>SQL‑мост</b><p>Перевести методологию в подсказку для выгрузки из базы данных.</p></div>
+          <div class="op"><b>Библиотека методик</b><p>Фиксировать уточнения Дениса как устойчивые алгоритмы расчёта.</p></div>
+          <div class="op"><b>Карта системы</b><p>Видеть, где много данных, а где остаются слепые зоны.</p></div>
+        </div>
+      </div>
+
+      <div class="card wide example">
+        <h2 class="section-title">Пример: «подскажи, как и из чего считать нагрузку на мобильные комплексы»</h2>
+        <p class="note" style="margin-top:0">Мастер‑реестр показывает, какие исходные показатели можно связать в методику расчёта.</p>
+        <div class="formula-grid">
+          <div class="formula"><b>Пациенты на комплекс</b><p>число пациентов, получивших помощь с использованием ПМК / количество мобильных медицинских комплексов</p></div>
+          <div class="formula"><b>Выезды на комплекс</b><p>количество выездов передвижных медицинских комплексов / количество мобильных медицинских комплексов</p></div>
+          <div class="formula"><b>Пациенты на выезд</b><p>число пациентов при выездах ПМК / количество выездов ПМК</p></div>
+        </div>
+        <ul class="bullets">
+          <li><b>21_РПМПЗЗ_авто</b> → 28_1: пациенты, которым оказана помощь с использованием передвижных медицинских комплексов.</li>
+          <li><b>21_РПМПЗЗ_авто</b> → 30_6: количество выездов передвижных медицинских комплексов.</li>
+          <li><b>21_РПМПЗЗ_авто</b> → 10_1: оснащение медицинских организаций передвижными медицинскими комплексами.</li>
+          <li><b>30_ФПМПЗЗ</b> → пациенты при выездах подразделений ПМСП, мобильные медицинские комплексы, общее количество передвижных подразделений.</li>
+        </ul>
+        <div class="warning">Если нужен показатель «на 10 тыс. сельского населения» или «на одну медицинскую организацию», понадобится внешний proxy‑знаменатель: население, сельское население, число МО и т.п.</div>
+      </div>
+    </section>
+
+    <div class="footer">master_indicator_registry.csv: 21 542 строки, дублей по ключу нет.</div>
+  </main>
+  <script>
+    window.addEventListener('load', () => {
+      document.querySelectorAll('.bar-row').forEach((row, i) => {
+        const pct = row.dataset.pct || 0;
+        setTimeout(() => row.querySelector('.bar-fill').style.width = pct + '%', 180 + i * 130);
+      });
+    });
+  </script>
+</body>
+</html>
